@@ -1,0 +1,12 @@
+{
+ "size": 734287,
+ "pages": {
+  "2": "Indexing Process\nDocument data store\nText Acquisition\nIndex Creation\nE-mail, Web pages,\nNews articles, Memos, Letters\nIndex\nText Transformation",
+  "3": "Search engine\nUser\nBrowser\nWeb\nQuery\nResults\nHost Info.\nRetriever\nCrawler\nIndexer\nCached\npages\n(Inverted)Index",
+  "8": "Retrieving Web Pages: From URL to Page\nCrawler\nDNS Server\nWebServer\nRequestIPfor\nwww.wikipedia.org\nIP is:\n208.80.154.224\nConnect to:\n208.80.154.224:80\nHTTP HEAD /\n<HTTPheadersfor/>\nHTTPGET/\n<HTMLcontentfor/>\nRequest process for http://www.wikipedia.org/",
+  "9": "Crawler Architecture\nURLs crawled\nand parsed\n福\nUnseen Web\nSeed\nPages\nURL frontier\nCrawling thread",
+  "11": "Web Crawler Steps\ndef crawl(seeds):\n#The frontier is initially the seed set\nfrontier.add_pages(seeds)\n#Iteratively crawl the next item in the frontier\nwhilenotfrontier.is_empty():\n#Crawl the next URL and extract anchor tags from it\nurl=frontier.choose_next()\npage=crawl_url（url)\nurls=parse_page(page)\n#Update the frontier and send the page to the indexer\nfrontier.add_pages（urls)\nsend_to_indexer(page)",
+  "13": "Web Crawler Architecture\nURL Frontier\nSelect the next URL waiting to be crawled.\nDNS\n2\nFind the IP address of the website.\nFetchfromWww\n3\nDownload the web page from the web server.\nContent Seen\nCheck whether the page content has already been processed. Skip duplicate content.\nParse\nExtract text and hyperlinks from the page.\nURL Filter\nKeep only URLs that satisfy the crawling rules.\nEliminate Duplicate URLs\nRemove URLs that have already been discovered or queued.\nReturntoURLFrontier\nAdd new URLs to the frontier and repeat the process.",
+  "14": "The Web is a graph\n/in dex.html\n/coutses\n/res\n/itdex htrml\n/irdex htrml\nwww.cs.umass .e d\n/to day\n/2006/09 /story.htrml\n/2005/s toxyhtrml\n/index html\n/2003/04 /sto ry.html\nwww.bbc.co .uk\n/ews htrl\nwww.c1.com\n/ ab out.htrl\nwww.whiteho use . gov\ncrawlersearchengine.com"
+ }
+}

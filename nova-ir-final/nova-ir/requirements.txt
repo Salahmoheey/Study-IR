@@ -1,0 +1,16 @@
+streamlit>=1.45
+nltk>=3.8
+pandas>=2.0
+numpy>=1.24
+requests>=2.28
+beautifulsoup4>=4.11
+pypdf>=4.0
+pypdfium2>=4.0
+python-pptx>=0.6.21
+python-docx>=1.0
+ddgs>=9.0
+anthropic>=0.40
+pytest>=7.0
+# Optional: OCR for NEW lecture PDFs that contain slides as pictures
+# (the OCR text of the included lectures is already cached in materials/.ocr_cache)
+# rapidocr-onnxruntime

@@ -1,0 +1,6 @@
+{
+ "size": 839765,
+ "pages": {
+  "4": "Inverted index\nInverted Index\nDocument Collection\n(term →list of documents)\nKeyword Search\nTerm\nPostings List\nD1\n(DocumentIDs)\nThequickbrownfox\nExample Query:\nanimal\nD3\njumpsoverthelazydog.\nbrown\nD1\n\"search engines\"\nbop\nD1\nengines\nD2,D4\nD2\nfox\nD1,D3\nfind\nD4\nInformationretrieval\nfound\nD3\nLookupeach term in theindex:\nisakeytechnology\nin\nD2\nin search engines.\n·search\n→\n{D2, D4}\ninformation\nD2\ninverted\nD4\n·engines→{D2,D4}\nis\nD2,D3\nD3\njumps\nD1\nThefoxisawildanimal\nkey\nD2\nfound in many countries.\nlazy\nD1\nmany\nD3\nResult Documents:\nrelevant\nD4\nD2, D4\nD4\nretrieval\nD2\nsearch\nD2,D4\n(documents that contain both\nSearch enginesuse\ntechnology\nD2\n\"search”and“engines\")\ninvertedindexesto\nthe\nD1,D3,D4\nfindrelevantdocuments.\nto\nD4\nuse\nD4\nwild\nD3"
+ }
+}

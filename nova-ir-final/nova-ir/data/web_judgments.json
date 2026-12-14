@@ -1,0 +1,156 @@
+{
+ "note": "Judged by reading the crawled pages (pool = top 30 of TF-IDF and BM25, plus pages known to fit). Edit them in the Evaluation page.",
+ "queries": [
+  {
+   "id": 1,
+   "query": "bm25 ranking library"
+  },
+  {
+   "id": 2,
+   "query": "web scraping html parser"
+  },
+  {
+   "id": 3,
+   "query": "stemming and tokenization of text"
+  },
+  {
+   "id": 4,
+   "query": "vector similarity search"
+  },
+  {
+   "id": 5,
+   "query": "full text search engine"
+  },
+  {
+   "id": 6,
+   "query": "extract keywords from text"
+  },
+  {
+   "id": 7,
+   "query": "web crawler framework"
+  },
+  {
+   "id": 8,
+   "query": "topic modeling"
+  },
+  {
+   "id": 9,
+   "query": "evaluate information retrieval metrics"
+  },
+  {
+   "id": 10,
+   "query": "remove stop words"
+  },
+  {
+   "id": 11,
+   "query": "clean and normalize text"
+  },
+  {
+   "id": 12,
+   "query": "semantic search with embeddings"
+  }
+ ],
+ "relevance": {
+  "1": [
+   1,
+   102,
+   3
+  ],
+  "2": [
+   8,
+   75,
+   79,
+   66,
+   72,
+   70,
+   73,
+   65,
+   71,
+   10,
+   76,
+   74,
+   77
+  ],
+  "3": [
+   20,
+   33,
+   34,
+   7,
+   88,
+   81,
+   21,
+   5,
+   82
+  ],
+  "4": [
+   45,
+   14,
+   15,
+   44,
+   13,
+   6,
+   46,
+   95,
+   48
+  ],
+  "5": [
+   53,
+   2,
+   50,
+   52,
+   3,
+   11,
+   12,
+   51
+  ],
+  "6": [
+   26,
+   25,
+   24,
+   88,
+   73
+  ],
+  "7": [
+   79,
+   80,
+   72
+  ],
+  "8": [
+   28,
+   29,
+   6,
+   30,
+   88
+  ],
+  "9": [
+   38,
+   39,
+   37,
+   36
+  ],
+  "10": [
+   18,
+   19,
+   89
+  ],
+  "11": [
+   89,
+   88,
+   91,
+   90
+  ],
+  "12": [
+   13,
+   46,
+   45,
+   40,
+   41,
+   105,
+   104,
+   3,
+   14,
+   44,
+   48
+  ]
+ }
+}

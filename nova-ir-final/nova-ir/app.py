@@ -5,6 +5,8 @@ Nova IR - course project: build your own search engine (CS418).
 """
 
 import streamlit as st
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 import ui_components as ui
 

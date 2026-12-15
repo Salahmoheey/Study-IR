@@ -70,10 +70,13 @@ tests/                  28 test
 
 ## Team
 1.Salah Mohy Mohamed
+
 2.Ahmed Mohamed Eid
+
 3.Romany Adel Khalil
+
 4.Basmala Rady Mohamed
+
 5.Hadeer gamal Fawzy
 T.A: Nagwa Gamal
 
-تفاصيل ربط كل خطوة بالسكشن والكود والأرقام: **PROJECT_STEPS.md**

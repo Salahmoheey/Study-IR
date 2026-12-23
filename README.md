@@ -1,9 +1,7 @@
 # ⚡ Nova IR — Build Your Own Search Engine (CS418)
 
 مشروع Information Retrieval كامل: **crawler → preprocessing → inverted index → TF-IDF + cosine → ranking → evaluation → optimization**،
-وفوقهم **course assistant** بيرد من المحاضرات الأول، ولو الموضوع مش موجود فيها بيدوّر على النت.
 
-كل الكود مبني بنفس أسلوب وأكواد السكاشن (3 → 7) ومعادلات المحاضرات، ومتأكد منه بـ tests من الأمثلة المحلولة في السكاشن نفسها.
 
 ## التشغيل
 

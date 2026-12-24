@@ -1,5 +1,11 @@
 # ⚡ Nova IR — Build Your Own Search Engine (CS418)
 
+> **[Explore the new Nova IR website →](https://salahmoheey.github.io/Study-IR/)** · [Full Streamlit lab](https://study-ir-x4sittjrmaw95yynejudxj.streamlit.app/) · [Jupyter notebooks](notebooks/)
+
+### Interactive web experience
+
+Search the 124 crawled pages or 1,460 CISI papers using TF-IDF and BM25. Inspect ranking scores and term statistics, explore the 10-stage pipeline, and compare the recorded benchmark results. The responsive, light/dark interface is hosted on GitHub Pages; the original Python and Streamlit app are preserved. See [web development and tests](web/) for the build workflow.
+
 مشروع Information Retrieval كامل: **crawler → preprocessing → inverted index → TF-IDF + cosine → ranking → evaluation → optimization**،
 
 

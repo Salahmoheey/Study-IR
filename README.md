@@ -1,5 +1,9 @@
 # ⚡ Nova IR — Build Your Own Search Engine (CS418)
 
+**Nova IR V2 · The Relevance Observatory**
+
+New cinematic, responsive experience with **BM25 + pseudo-relevance feedback (PRF)** alongside BM25 and TF-IDF. On a deterministic 24-query CISI holdout (52 tuning queries), MAP improved from 0.2217 to 0.2360 (+6.5% relative), and MRR from 0.6198 to 0.6655; P@10 decreased slightly from 0.3500 to 0.3458. This is an internal holdout experiment, not an independent new benchmark. See [evaluation and reproducible experiments](ranking_v2/) and [V2 build source](web/build_v2.py).
+
 > **[Explore the new Nova IR website →](https://salahmoheey.github.io/Study-IR/)** · [Full Streamlit lab](https://study-ir-x4sittjrmaw95yynejudxj.streamlit.app/) · [Jupyter notebooks](notebooks/)
 
 ### Interactive web experience
